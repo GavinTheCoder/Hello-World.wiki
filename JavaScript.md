@@ -1,33 +1,32 @@
-  JavaScript
+  # JavaScript
   
- Date Of Birth:  1993
-1.JavaScript is a scripting language that enables you to create dynamically updating content, control multimedia, animate images, and pretty much everything else.
+ ## Date Of Birth:  1993
 
-2.
+##### JavaScript is a scripting language that enables you to create dynamically updating content, control multimedia, animate images, and pretty much everything else.
 
-	hello world:
+hello world:
   
 Code:
 
-text(“string”,x,y)
+    text(“string”,x,y)
 
-HH:
+HelloWorld:
 
-text(“hello world”,x,y)
+    text(“hello world”,x,y)
 
 HH in the center
 
-text(“hello world”,200,200)
+    text(“hello world”,200,200)
 
-	for:
+for:
   
-var i;
+    var i;
 
-for (i = 0; i < [array-to-add.length; i++) { 
+    for (i = 0; i < [array-to-add.length; i++) { 
 
-  text += array-to-add[i] + “<br>";
+       text += array-to-add[i] + “<br>";
   
-}
+      }
 
 The “<br>” is just for braking line
 
